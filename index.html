@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Form</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <form action="index.php" method="POST" enctype="multipart/form-data">
+        <h2>Register Form</h2>
+
+        <div class="form-group">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" minlength="6" maxlength="15" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="etc@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="06XXXXXXXX" pattern="[0-9]{10,}">
+        </div>
+
+        <div class="form-group">
+            <label for="birthday">Birthdate:</label>
+            <input type="date" id="birthday" name="birthday">
+        </div>
+
+        <div class="form-group">
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="0" max="99" value="1">
+        </div>
+
+        <div class="form-group">
+            <label>Title:</label>
+            <div class="radio-group">
+                <input type="radio" id="Mr" name="title" value="Mr.">
+                <label for="Mr">Mr.</label>
+                <input type="radio" id="Ms" name="title" value="Ms.">
+                <label for="Ms">Ms.</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="payment">Payment:</label>
+            <select id="payment" name="payment">
+                <option value="visa">Visa</option>
+                <option value="mastercard">Mastercard</option>
+                <option value="paypal">PayPal</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="comment">Comment:</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Leave a message..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="file">Profile Picture (PNG):</label>
+            <input type="file" id="file" name="file" accept="image/png">
+        </div>
+
+        <div class="btn-container">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+
+</body>
+</html>
